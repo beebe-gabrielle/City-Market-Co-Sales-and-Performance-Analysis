@@ -2,7 +2,7 @@
 
 # City Market Co. | Sales & Performance Analysis
 
-**Tableau Dashboard:**  
+**Tableau Dashboard:** [Download Tableau Workbook (.twb)](City%20Market%20Dashboard.twb)
 
 ## Tools Used
 
