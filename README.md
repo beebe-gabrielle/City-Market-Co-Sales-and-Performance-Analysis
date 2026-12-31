@@ -1,133 +1,125 @@
-<img width="760" height="168" alt="image" src="https://github.com/user-attachments/assets/505a986e-df1d-4041-8764-ef999a9a0220" />
-
-<p></p>
+<img width="760" height="168" alt="City Market Co." src="https://github.com/user-attachments/assets/505a986e-df1d-4041-8764-ef999a9a0220" />
 
 # City Market Co. | Sales & Performance Analysis
 
+**Tableau Dashboard:**  
+
 ## Tools Used
 
-**Excel** - Data Cleaning, Validation, Calculations
+**Excel** – Data Profiling, Cleaning, Validation, Calculations
 
-**Tableau** - Data Modeling, Visualization, Dashboard
+**Tableau** – Data Modeling, Calculated Fields, Data Visualization, Interactive Dashboard
 
 ## Project Overview & Objectives
-City Market Co. is a fictional retailer seeking to understand the drivers of sales and profitability across its 20 store locations. Management needs visibility into company-wide growth, product profitability, seasonal trends, and category performance, particularly where high sales volume is not translating into proportional profit.
 
-This analysis aims to translate raw sales data into actionable insights that will address the following business questions posed by management:
+City Market Co. is a fictional retailer seeking to understand sales and profitability across its 20 store locations. Management needs greater visibility into revenue growth, seasonal trends, product category performance, and return rates to identify opportunities for improving profitability.
 
-* **Is revenue growing over the long term, independent of seasonal spikes?**
+This project analyzes five years of retail sales data (2021–2025) to identify performance trends and support data-driven business decisions.
 
-* **How consistent is the seasonal pattern across years?**
-  
-* **Which categories drive both profit and margin?**
+The analysis aims to address the following business questions:
 
-* **Which categories carry the highest order values, and which have return-rate problems?**
+- What does the long-term revenue trend indicate about company growth?
+- How consistent are seasonal sales patterns across years?
+- Which product categories generate above-average profit and profit margins?
+- How do average order values and return rates vary across product categories?
+- Which areas present the greatest opportunities for improving profitability?
 
-## Summary of Findings
-**Revenue is growing beyond seasonality.** A linear trend line shows baseline monthly revenue rising from roughly $1M to about $1.4M between 2021 and 2025.
-  
-**The seasonal pattern is consistent.** November and December are the strongest months in every year, and January and February are consistently among the softest.
+# Dashboard Overview
 
-**Toys and Electronics are the core profit drivers,** pairing above-average profit with above-average margin. Home also narrowly clears both averages.
-  
-**Beauty and Apparel carry a return-rate problem.** Both pair high revenue with return rates well above the 4.0% company average (8.5% and 7.6%), which puts pressure on the profit they deliver.
+## Executive Sales & Performance Dashboard
 
-## Executive Sales & Performance Dashboard 
+Examines revenue growth, seasonal sales trends, category profitability, average order values, and product return rates.
 
-<img src="Sales_&_Performance_Dashboard.png" width="900" alt="City Market Co. executive dashboard">
+<img src="Sales_&_Performance_Dashboard.png" width="900" alt="City Market Co. Executive Sales and Performance Dashboard">
 
-<p></p>
+## Key Findings
 
-## Headline KPIs (all regions, all years)
+The following findings address the business questions established at the beginning of the analysis.
 
-| Metric | Value |
-|---|---|
-| Total Revenue | $73,702,716 |
-| Profit Margin | 20.7% |
-| Average Order Value | $627.04 |
-| Return Rate | 4.0% |
+**What does the long-term revenue trend indicate about company growth?**
 
-## Dashboard Views
+The linear revenue trend increased from approximately $1 million to $1.4 million in monthly revenue between 2021 and 2025, indicating sustained long-term growth alongside recurring seasonal fluctuations.
 
-| View | What it shows |
-|---|---|
-| **Monthly Revenue & Long-Term Growth** | Monthly revenue line with a linear trend line to separate baseline growth from seasonal peaks |
-| **Monthly Revenue by Year (heatmap)** | Month × year grid showing recurring year-end (Nov–Dec) peaks, ranging from ~$704K to ~$2.1M |
-| **Profitability & Margin by Category** | Profit vs. margin scatter with crosshairs at company averages (20.7% margin / $1.91M profit) |
-| **Revenue Contribution by Category** | Ranked revenue by category against the $9.2M category average |
-| **Average Order Value by Category** | AOV by category against the $627.04 company baseline |
-| **Return Rate by Category** | Return rate by category against the 4.0% company average; categories above average are highlighted |
+**How consistent are seasonal sales patterns across years?**
 
-**Filters:** Region, Category, Year, Month (apply across all views).
+November and December consistently generated the highest monthly revenue, reaching approximately $2.1 million during peak periods. January and February were consistently among the lowest-performing months, demonstrating a recurring annual sales pattern.
 
-## Key Insights
+**Which product categories generate above-average profit and profit margins?**
 
-* **Is revenue growing over the long term, independent of seasonal spikes?** Yes. The linear trend line rises steadily from roughly $1M to about $1.4M in monthly revenue between 2021 and 2025, showing baseline growth that is not explained by seasonal peaks alone.
+Toys and Electronics exceeded both the average profit margin of 20.7% and average category profit of $1.91 million. Home also exceeded both benchmarks and recorded the highest profit margin at approximately 29%. Sports maintained a strong margin of approximately 25% but generated below-average total profit.
 
-* **How consistent is the seasonal pattern across years?** Very consistent. November and December are the strongest months in every year (reaching about $2.1M), with 2023–2025 showing the highest year-end revenue. January and February are consistently among the softest months.
+**How do average order values and return rates vary across product categories?**
 
-* **Which categories drive both profit and margin?** Toys and Electronics are the core drivers, landing in the top-right quadrant with above-average profit and margin (vs. the 20.7% margin / $1.91M profit company averages). Home also clears both averages, but only narrowly on profit despite having the highest margin (about 29%). Sports has a strong margin (about 25%) but below-average profit because of its lower revenue. Apparel, Toys, and Electronics together generate roughly 49% of total revenue.
+Toys recorded the highest average order value at $960.30, followed by Beauty at $797.48. Home recorded the lowest at $361.76. Beauty (8.5%), Apparel (7.6%), and Electronics (5.0%) exceeded the company-wide return rate of 4.0%, highlighting opportunities to investigate product returns.
 
-* **Which categories carry the highest order values, and which have return-rate problems?** Toys ($960.30) and Beauty ($797.48) lead on AOV, while Home is lowest at $361.76. Beauty (8.5%), Apparel (7.6%), and Electronics (5.0%) exceed the 4.0% company average return rate. Beauty and Apparel are the biggest concern, since they pair high revenue and order value with high returns.* 
+**Which areas present the greatest opportunities for improving profitability?**
 
-## Recommendations
+Reducing returns within Beauty and Apparel, increasing sales volume within high-margin categories such as Home and Sports, and maintaining strong performance within Toys and Electronics present the clearest opportunities for improving profitability.
 
-- Protect and scale **Toys** and **Electronics**, which combine strong profit with strong margin.
-- Investigate **Beauty and Apparel returns** (quality, sizing, product descriptions) to recover margin on high-revenue categories.
-- Explore ways to grow volume in **Home** and **Sports**, where margins are strong but revenue is low.
-- Plan inventory, staffing, and marketing spend around the **Nov–Dec peak**, and consider promotions to lift softer months (Jan–Feb).
+## Business Recommendations
+
+Based on these findings, City Market Co. could consider the following recommendations:
+
+- **Prioritize high-performing categories.** Maintain and expand Toys and Electronics performance, as both categories generate above-average profit and profit margins.
+- **Investigate elevated return rates.** Review product quality, sizing, and product descriptions within Beauty and Apparel to identify potential contributors to returns.
+- **Increase sales within high-margin categories.** Evaluate targeted marketing and promotional strategies to increase sales volume within Home and Sports.
+- **Optimize seasonal planning.** Align inventory, staffing, and marketing resources with peak demand in November and December while exploring promotional opportunities during slower months.
+- **Monitor sales and profitability together.** Track revenue, profit margins, average order values, and return rates to evaluate whether sales growth translates into improved profitability.
 
 ## Conclusion
 
-City Market Co. is on a healthy long-term growth path, with revenue climbing steadily beyond the effect of seasonal peaks. Performance is highly seasonal: November and December consistently deliver the strongest results, so planning around the year-end surge is critical.
+The City Market Co. analysis identified sustained revenue growth, consistent seasonal sales patterns, and opportunities to improve category-level profitability.
 
-Profitability is not evenly distributed across the portfolio. Toys and Electronics are the clearest core drivers, while Home and Sports show healthy margins but limited scale. Beauty and Apparel generate substantial revenue and high order values, but their elevated return rates put pressure on the profit they deliver.
+By combining Excel data preparation with interactive Tableau reporting, this project establishes a foundation for ongoing retail performance monitoring and data-driven decision-making aimed at improving sales and profitability.
 
-The biggest opportunities lie in protecting the strongest categories, reducing returns in high-revenue categories, and building volume where margins are already strong, so that sales growth translates into proportionally stronger profit.
+# Data Overview
 
-## Data Overview
+The project uses a synthetic retail sales dataset covering five years of transactions across 20 store locations. Raw transactional records were cleaned and validated in Excel before being prepared for analysis in Tableau.
 
-To ensure accurate analysis, raw transactional records were processed and validated in Excel before being modeled in Tableau. The primary dataset covers retail sales transactions across 20 store locations, tracking order details, product classifications, financial metrics, and customer demographics.
+## Dataset Structure
 
-**Data Cleaning & Quality Log:**
-* Imputations and Calculations: Imputed missing 'profit' values using 'net_sales_clean - cost_clean', resolved 3,498 missing 'cost' records using 'net_sales_clean - profit_clean', and created a financial_completeness_flag (Complete, Incomplete, Not Usable) to classify record integrity.
+| Data Group | Description |
+|---|---|
+| Order Information | Transaction identifiers, order dates, sales channels, and customer segments |
+| Store Information | Store identifiers and geographic regions |
+| Product Information | Product categories and subcategories |
+| Financial Information | Sales, costs, quantities, and profit |
+| Performance Information | Product returns, shipping times, and customer satisfaction |
 
-* Formatting & Standardization: Standardized text fields, converted numeric strings to clean numeric data types, and addressed negative values in return flags.
+## Data Cleaning & Quality Log
 
-**Key Data Attributes:**
-* Order Info: order_id, order_date, order_time, channel, customer_segment
+**Financial Calculations:** Calculated missing profit values using net sales and cost, and resolved 3,498 missing cost records using available net sales and profit values.
 
-* Geography & Store: store_id, region
+**Formatting & Standardization:** Standardized text fields and converted numeric strings into appropriate numerical data types.
 
-* Product Hierarchy: category, subcategory
+**Data Validation:** Identified and addressed negative values within return flags.
 
-* Financial Metrics: unit_price, quantity, gross_sales, net_sales, cost, profit
+**Data Completeness:** Created a financial completeness flag to classify records as Complete, Incomplete, or Not Usable.
 
-* Performance & Data Quality: shipping_days, satisfaction score, return_flag, financial_completeness_flag
+## Key Data Attributes
+
+- **Order Information:** order_id, order_date, order_time, channel, customer_segment
+- **Store Information:** store_id, region
+- **Product Information:** category, subcategory
+- **Financial Metrics:** unit_price, quantity, gross_sales, net_sales, cost, profit
+- **Performance & Data Quality:** shipping_days, satisfaction score, return_flag, financial_completeness_flag
 
 **Figure 1: Data Cleaning & Transformation Log Sample**
 
-<img width="1146" height="131" alt="image" src="https://github.com/user-attachments/assets/2b1717a0-1537-4deb-a702-27310b6ad591" />
+<img width="1146" height="131" alt="Data Cleaning and Transformation Log" src="https://github.com/user-attachments/assets/2b1717a0-1537-4deb-a702-27310b6ad591" />
 
 **Figure 2: Cleaned Dataset Sample**
 
-<img width="1218" height="203" alt="image" src="https://github.com/user-attachments/assets/bfc55982-0e41-4d05-9d20-3640045e3dbe" />
+<img width="1218" height="203" alt="Cleaned Dataset Sample" src="https://github.com/user-attachments/assets/bfc55982-0e41-4d05-9d20-3640045e3dbe" />
 
-<img width="1288" height="120" alt="image" src="https://github.com/user-attachments/assets/84798493-6f01-49f5-b85b-80e0f72f5d4a" />
+<img width="1288" height="120" alt="Cleaned Dataset Sample" src="https://github.com/user-attachments/assets/84798493-6f01-49f5-b85b-80e0f72f5d4a" />
 
 ## Limitations
 
-* The data is synthetic, so findings illustrate the analytical process and are not real business results.
-  
-* The trend line is linear and shows the overall direction of revenue, not year-to-year changes in growth rate.
-  
-* The dataset has no return reason codes, so the analysis shows where returns are high but cannot explain why.
-
-* Some cost and profit values were imputed from other fields, so margin figures depend on those calculations.
-
-
-
-
+- **Synthetic Data:** The analysis uses simulated retail sales data and does not represent an actual organization's performance.
+- **Financial Completeness:** Some missing cost and profit values were calculated using available financial information, which may influence profitability metrics.
+- **Return Data:** Return reason codes were unavailable, limiting the ability to identify the causes of elevated return rates.
+- **Trend Analysis:** The linear trend line illustrates overall revenue direction but does not formally adjust for seasonality.
 
 
 
