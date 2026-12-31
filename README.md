@@ -30,7 +30,7 @@ The analysis aims to address the following business questions:
 
 Examines revenue growth, seasonal sales trends, category profitability, average order values, and product return rates.
 
-<img src="Sales_&_Performance_Dashboard.png" width="900" alt="City Market Co. Executive Sales and Performance Dashboard">
+<img src="Images/Sales_&_Performance_Dashboard.png" width="900" alt="City Market Co. Executive Sales and Performance Dashboard">
 
 ## Key Findings
 
